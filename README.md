@@ -2,6 +2,13 @@
 
 ComfyUI용 LoRA(`.safetensors`) 폴더를 병렬 스캔하여 모델별 Dynamic Prompts 와일드카드(`.txt`)를 자동 생성하는 **초경량 완전 포터블** Rust Windows GUI 애플리케이션입니다 (`eframe` / `egui` 0.29).
 
+## 소개 및 사용 안내
+
+- ComfyUI용 LoRA(`.safetensors`) 폴더를 병렬 스캔하여 모델별 Dynamic Prompts 와일드카드(`.txt`)를 자동 생성하는 초경량 완전 포터블 Rust Windows GUI 애플리케이션입니다.
+- 사용방법이 직관적이기 때문에 별도로 설명은 하지 않겠습니다.
+- 개인적 목적으로 만들었기 때문에 모든 모델을 지원하는 것이 아니고 제가 주로 사용하는 모델들만 지원하게 만들었습니다.
+- 모델별로 LoRA 파일들을 구분해서 저장해 놓으셨다면 자동으로 wildcard용 text file을 생성할 수 있으므로 편하게 사용하실 수 있을 것입니다. 그러나 다양한 모델들이 한 폴더에 섞여 있을 때에도 **‘출력파일명’** 옆의 **‘모델별 파일 분리’**를 check하시면 각각의 모델별로 따로 text를 출력하는 기능이 있기 때문에 어렵지 않게 쓰실 수 있습니다.
+
 ## 다운로드 (Download)
 
 최신 Windows x64 실행 파일(`LoRaWCGUI.exe`, 약 **2.40 MB**)은 [GitHub Releases](https://github.com/j1chju69/LoRaWCGUI/releases/latest)에서 내려받아 별도 설치 없이 바로 실행할 수 있습니다.
